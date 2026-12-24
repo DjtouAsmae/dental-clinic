@@ -42,6 +42,8 @@
     <title>عيادة الاسنان ابتسامة</title>
   </head>
   <body>
+
+     <!-------------------------- section header --------------------------------  -->
     <header class="section-header" id="header">
       <div class="container header">
 
@@ -154,7 +156,7 @@
             <img
               class="service-image"
               src="images/service-braces.webp"
-              alt="أيقونة التقويم المشفاف والمعدني"
+              alt="أيقونة التقويم الشفاف والمعدني"
               loading="lazy"
                width="100" height="100"
             />
@@ -209,12 +211,12 @@
           </div>
 
           <div class="image-question">
-            <img src="images/tooth-mascot.webp" alt="tooth-mascot" loading="lazy" " width="200" height="250" />
+            <img src="images/tooth-mascot.webp" alt="tooth-mascot" loading="lazy"  width="200" height="250" />
           </div>
         </div>
       </div>
     </section>
-    <!-------------------------- section question --------------------------------  -->
+    <!-------------------------- section footer --------------------------------  -->
 
     <section class="section-footer" id="footer">
       <div class="container">
@@ -249,9 +251,12 @@
     </section>
     <!-- ---------------  dialog ---------------------------- -->
     <dialog id="my-dialog" class="my-dialog shadow">
-      <button id="close-btn" class="dialog-close" type="button" aria-label="إغلاق">
+       <div class="dialog-body">
+         <button id="close-btn" class="dialog-close" type="button" aria-label="إغلاق">
         <ion-icon class="icon-close" name="close-outline"></ion-icon>
       </button>
+
+
        <div class="dialog-head">
          <ion-icon class="icon-calender" name="calendar-outline"></ion-icon>
         <h2 class="large-text"> احجز موعدك الآن </h2>
@@ -261,26 +266,35 @@
           <ion-icon name="person-outline"></ion-icon>
           <input type="text" id="name" placeholder="الاسم الكامل" aria-label="الاسم الكامل" />
         </div>
+
+
         <div class="field">
            <ion-icon name="call-outline"></ion-icon>
           <input type="text" id="phone" placeholder="رقم الهاتف" aria-label="رقم الهاتف"  />
         </div>
+
+
     <div class="field">
           <select id="service-select">
           <option value="">اختر الخدمة</option>
           <option value="fillings">الحشوات التجميلية وعلاج العصب</option>
           <option value="whitening">تنظيف وتبييض الأسنان</option>
-          <option value="braces">التقويم المشفاف و المعدني</option>
+          <option value="braces">التقويم الشفاف و المعدني</option>
           <option value="implants">زراعة الاسنان والفحوصات الدورية</option>
         </select>
     </div>
-      <button id="confirm-btn" class=" btn confirm-btn">تأكيد الحجز</button>
+ <button id="confirm-btn" class=" btn confirm-btn">تأكيد الحجز</button>
+
+  </div>
+     
+     
     </dialog>
 
 <!-- ---------------  dialog ---------------------------- -->
 
     <dialog id="schedule-dialog" class="my-dialog schedule-dialog shadow">
-  <button id="schedule-close-btn" class="dialog-close" type="button" aria-label="إغلاق">
+      <div class="dialog-body">
+         <button id="schedule-close-btn" class="dialog-close" type="button" aria-label="إغلاق">
     <ion-icon name="close-outline"></ion-icon>
   </button>
 
@@ -307,6 +321,8 @@
       <span class="schedule-status schedule-status--free">متاح</span>
     </li>
   </ul>
+      </div>
+ 
 </dialog>
   </body>
 </html>
