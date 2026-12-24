@@ -1,8 +1,7 @@
 # 🦷 عيادة ابتسامة للأسنان | Ibtisama Dental Clinic
 موقع تعريفي متجاوب لعيادة أسنان افتراضية  طلبها  مني  الذكاء الاصطناعي   gemini و ساعدني  في  تصحيح  الأخطاء  وتوجيه  claud، مكتوب بـ HTML وCSS وJavaScript بدون أي مكتبات أو أطر عمل. يعرض الخدمات والأسئلة الشائعة وبيانات التواصل، ويتيح حجز موعد من نافذة منبثقة.
 
-🔗 **الموقع المباشر:** = (https://djatouasmaa93.github.io/dental-clinic/)
-
+🔗 **الموقع المباشر:** = (https://djtouasmae.github.io/dental-clinic/)
 ## 📸 لقطات الشاشة
 
 | الحاسوب | الجوال |
@@ -48,7 +47,7 @@ dental-clinic/
 
 1. حمّل المشروع أو انسخه:
    ```bash
-   git clone https://github.com/USERNAME/dental-clinic.git
+   git clone (https://djtouasmae.github.io/dental-clinic/)
    ```
 2. افتح المجلد في **VS Code**.
 3. شغّل `index.html` بإضافة **Live Server**، أو افتحه مباشرة في المتصفح.
