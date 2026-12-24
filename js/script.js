@@ -56,6 +56,13 @@ function clearFields() {
   dialog.querySelector('select').value=""
 }
 
+[dialog, scheduleDialog].forEach(function (d) {
+  d.addEventListener("click", function (event) {
+    if (event.target === d) d.close();
+  });
+});
+
+
 document.getElementById("confirm-btn").addEventListener("click", function () {
   const name = document.getElementById("name").value.trim();
 const phone = document.getElementById("phone").value.trim();
