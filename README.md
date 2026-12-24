@@ -8,7 +8,7 @@
 
 | الحاسوب | الجوال |
 |---|---|
-| ![Desktop](screenshots/desktop.png) | ![Mobile](screenshots/mobile.png) |
+| ![Desktop](./screenshots/desktop.PNG) | ![Mobile](./screenshots/mobile.PNG) |
 
 
 
