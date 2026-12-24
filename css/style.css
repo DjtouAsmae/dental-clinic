@@ -185,13 +185,12 @@ background-color: var(--text-color);
 }
 
 
-details{
-  border-bottom: 1px  solid var(--line-color);
+
+
+details p {
+  padding: 1.4rem 1.6rem;
 }
 
-details p{
-  padding: 1rem;
-}
 
 details[open] summary{
     background-color: #e6f4fd;   
@@ -201,14 +200,21 @@ details[open] summary  ,
 details summary {
    border-radius: 10px;
   justify-content: space-between;
-  align-items: center
+  align-items: center;
+     padding: 1rem 1.6rem; 
+  cursor: pointer;
 }
 
+
+details:not(:last-child) {
+  border-bottom: 1px solid var(--line-color);
+}
 
 
 details[open] summary ion-icon {
   transform: rotate(180deg);
-  transition: transform 0.3s
+  transition: transform 0.3s;
+  flex-shrink: 0;
 }
 
 summary::-webkit-details-marker { display: none; }
@@ -276,12 +282,15 @@ summary::-webkit-details-marker { display: none; }
   border-radius: 10px ;
 }
 
-.my-dialog[open] {        
+.my-dialog { padding: 0; }
+.dialog-body { padding: 2.4rem ; display: flex; flex-direction: column; gap: 1.2rem; }
+
+
+.dialog-body[open] {        
   display: flex;
   flex-direction: column;
   gap: 1.2rem;
 }
-
 
 .field {
   position: relative;       
